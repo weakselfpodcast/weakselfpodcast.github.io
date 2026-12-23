@@ -1,5 +1,6 @@
 title: weak self podcast
 author: weakselfpodcast
+podcast_feed_url: "https://weakself.dev/podcast.xml"
 description: > # this means to ignore newlines until "show_exerpts:"
   在 iOS 開發圈打滾的台灣工程師，專為 Apple/iOS 開發者而製作的 Podcast。主講人一三、波肥。
 show_excerpts: true # set to true to show excerpts on the homepage
@@ -22,7 +23,6 @@ texture:
   # generate social links in footer
   social_links:
     twitter: weak_self
-    rss: rss
  
 # If you want to link only specific pages in your header, uncomment
 # this and add the path to the pages in order as they should show up
