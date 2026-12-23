@@ -261,13 +261,17 @@ class PagesTests(unittest.TestCase):
                 super().__init__()
                 self.feeds = []
                 self.links = []
+                self.rss_badges = []
                 self.feed(path.read_text(encoding="utf-8"))
                 self.close()
 
             def handle_starttag(self, tag, attrs):
                 a = dict(attrs)
                 if tag == "a":
-                    self.links.append(a.get("href"))
+                    if "fs-archive__rss" in a.get("class", "").split():
+                        self.rss_badges.append(a.get("href"))
+                    else:
+                        self.links.append(a.get("href"))
                 if (
                     tag == "link"
                     and "alternate" in a.get("rel", "").split()
@@ -290,6 +294,14 @@ class PagesTests(unittest.TestCase):
                 )
                 if path != site / "404.html":
                     self.assertEqual(page.links.count(podcast), 1)
+                    self.assertEqual(page.rss_badges, [podcast])
+                    self.assertIn("https://podcasts.apple.com/tw/podcast/weak-self/id1474108801", page.links)
+                    self.assertIn("https://open.spotify.com/show/4qAJjdyhx5AgHHL4VuTauj", page.links)
+                    self.assertIn(
+                        "https://www.youtube.com/playlist?list=PLLkiBmcsjBynSYVEQkgjun7uMQz0m00w7",
+                        page.links,
+                    )
+                    self.assertNotIn("https://pca.st/9Z02", page.links)
 
     def test_only_public_output_is_published(self):
         site = Path(SITE_OUTPUT)

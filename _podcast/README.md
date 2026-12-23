@@ -50,6 +50,8 @@ python -B _podcast/update_player.py 115 /path/to/115.mp3
 
 `assets/podcast/shikwasa/` 收錄 [Shikwasa 2.2.1](https://www.npmjs.com/package/shikwasa/v/2.2.1) 的 ES 模組、樣式及 MIT 授權。這份模組保留 seek 和章節比對的小數秒精度，播放時間與章節時間顯示時才捨去小數。更新套件時請檢查這些差異，並測試第 101 集的 75.211 秒章節及第 21 集的一般播放。
 
+首頁和頁尾共用 `_includes/subscribe.html`。RSS 按鈕保留原生連結，可按右鍵複製。
+
 ## 媒體路徑
 
 R2 的 MP3 固定用 `N/N.mp3`，集數不補零，例如 `0/0.mp3`、`1/1.mp3`、`115/115.mp3`。獨立試聽集用 `trailer/trailer.mp3`。

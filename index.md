@@ -13,7 +13,7 @@ permalink: index.html
 
 **weak self** 支援任何 podcast 播放軟體，只要訂閱我們的 [RSS]({{ site.podcast_feed_url }}) 網址即可。
 
-<a href="https://podcasts.apple.com/tw/podcast/weak-self/id1474108801"><img src="/apple_podcasts.png" width="150" alt="Listen on Apple Podcasts"></a> <a href="https://pca.st/9Z02"><img src="/pocket_casts.png" width="150" alt="Listen on Pocket Casts"></a> <a href="https://open.spotify.com/show/4qAJjdyhx5AgHHL4VuTauj"><img src="/spotify.png" width="150" alt="Listen on Spotify"></a>
+{% include subscribe.html %}
 
 ## 線上收聽
 

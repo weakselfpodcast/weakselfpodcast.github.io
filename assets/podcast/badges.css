@@ -1,0 +1,43 @@
+.fs-archive__actions { container-type:inline-size; }
+.fs-badges {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 165px));
+    gap: 4px 10px;
+}
+.fs-badges a {display: flex; align-items: center; min-height: 44px; border-radius: 10px; container-type: inline-size;}
+.fs-badges a:hover {opacity: .82;}
+/* Match the proportions and left insets of Apple's 164.8566 × 40 artwork. */
+.fs-badge {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    aspect-ratio: 164.8566 / 40;
+    background: url("badge-frame.svg") center / 100% 100% no-repeat;
+    color: #fff;
+    font: 600 9.9cqi/1 -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+    letter-spacing: -.025em;
+}
+.fs-badge img, .fs-badge svg {flex: none; width: 15.25%; height: auto; margin-left: 4.55%;}
+.fs-badge > span {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .25em;
+    padding-inline: 3.4%;
+    white-space: nowrap;
+}
+.fs-badge small {font-size: .89em; font-weight: 500; letter-spacing: normal;}
+@container (width < 580px) {
+    .fs-badges {grid-template-columns: repeat(2, minmax(0, 165px));}
+}
+@container (width < 270px) {
+    .fs-badges {grid-template-columns: minmax(0, 165px);}
+}
+.fs-archive__actions:not(.is-copied) .fs-rss-check,
+.fs-archive__actions.is-copied .fs-rss-waves {display: none;}
+.fs-archive__actions [role=status] {display: block; color: inherit; font-size: .88rem;}
+/* The checkmark is visual feedback. Announce success without moving the page. */
+.fs-archive__actions.is-copied [role=status] {position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%);}
+.fs-badges a:hover {border-bottom: none;}
+.fs-badges a:focus-visible {outline: 2px solid #fc5fa3; outline-offset: 2px;}

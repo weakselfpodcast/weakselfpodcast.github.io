@@ -63,7 +63,9 @@ class PlayerTests(unittest.TestCase):
 
         site = Path(PAGES)
         players = json.loads(PLAYERS.read_text(encoding="utf-8"))
-        for filename in ("shikwasa/shikwasa.es.js", "shikwasa/style.css", "player.js", "player.css"):
+        for filename in ("shikwasa/shikwasa.es.js", "shikwasa/style.css", "player.js", "player.css",
+                         "apple-podcasts.svg", "spotify.svg", "youtube.svg", "badge-frame.svg",
+                         "badges.css", "copy-rss.js"):
             self.assertTrue((site / "assets/podcast" / filename).is_file(), filename)
         for n, item in episodes().items():
             with self.subTest(episode=n):
