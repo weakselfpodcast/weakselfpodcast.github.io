@@ -7,7 +7,7 @@ permalink: index.html
 
 # weak self podcast
 
-集結弱弱的我，也可以組成強大的社群。在 iOS 開發圈打滾的台灣工程師，專為 Apple & iOS 開發者而製作的 Podcast。主持人<a href="https://twitter.com/@ethanhuang13">一三</a>、<a href="https://twitter.com/@PofatTseng">波肥</a>。內容涵蓋了 iOS 與 Apple 開發圈的新知討論、踩坑經驗、人物採訪、社群活動、職場生活。
+集結弱弱的我，也可以組成強大的社群。在 iOS 開發圈打滾的台灣工程師，專為 Apple & iOS 開發者而製作的 Podcast。主持人<a href="https://twitter.com/@ethanhuang13">一三</a>、<a href="https://twitter.com/@PofatTseng">波肥</a>、喬喬。內容涵蓋了 iOS 與 Apple 開發圈的新知討論、踩坑經驗、人物採訪、社群活動、職場生活。
 
 ## 訂閱方式
 
@@ -72,11 +72,11 @@ permalink: index.html
 [@PofatTseng](https://twitter.com/@PofatTseng)
 
 **喬喬** / Joe
-已隱退山林，不管俗事
+~~已隱退山林，不管俗事~~塵緣未了，大隱於市
 
 ## 常見問題
 Q: 這個 podcast 是關於什麼？  
-A: 三個（後來剩兩個）在 iOS 開發圈打滾一段時間的台灣軟體工程師，想到一些 Apple/iOS 開發相關題目來聊聊。偶爾會有特別來賓訪談。
+A: 三個在 iOS 開發圈打滾一段時間的台灣軟體工程師，想到一些 Apple/iOS 開發相關題目來聊聊。偶爾會有特別來賓訪談。
 
 Q: 你們的更新時間與頻率？  
 A: 我們不定期會更新，最短是一週一次。如果該週有節目的話，通常會在週一凌晨上線。所以你的 Blue Monday 有我們的陪伴。
