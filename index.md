@@ -339,8 +339,15 @@ A: 先說聲謝謝🙏，請參考下方說明。
 ### 章節（Chapter Marker）
 <img src="chapter_marks.jpg" width="414" alt="章節功能 chapter mark" style="border:0.5px #222 solid;">
 
-## 後台系統
-我們使用 [Substack](https://weakself.substack.com) 上架。您可以在 Substack 訂閱我們的節目，即可收到新節目通知的電子報。
+## 電子報
+您可以在 [Substack](https://weakself.substack.com) 訂閱我們節目的電子報，即可收到新節目通知。
 
-## 副產品
-因為要整理 podcast 的話題，蒐集了不少材料。沒有機會錄製的部分就放在[«13 的 Apple 開發者週報»](https://ethanhuang13.com)，歡迎訂閱。
+## 主持人的其他 Podcast
+
+一三
+
+- [前景時間](https://ethanhuang13.plus/foreground-session/)
+
+波肥
+
+- [Pofat 講 code podcast](https://kongcode.tw)
