@@ -1,0 +1,7 @@
+{%- assign number = page.slug -%}
+{%- assign player = site.data.players[number] -%}
+{%- capture audio_url -%}https://op3.dev/e/audio.weakself.dev/{{ number }}/{{ number }}.mp3{%- endcapture -%}
+<div id="listen" data-src="{{ audio_url }}" data-title="{{ page.title | escape }}"
+     data-duration="{{ player.duration }}" data-chapters="{{ player.chapters | jsonify | escape }}">
+  <audio preload="none" controls src="{{ audio_url }}"></audio>
+</div>

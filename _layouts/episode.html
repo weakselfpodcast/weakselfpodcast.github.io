@@ -1,7 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="zh-Hant">
 <head>
   {%- include head.html -%}
+  <link rel="stylesheet" href="/assets/podcast/shikwasa/style.css">
+  <link rel="stylesheet" href="/assets/podcast/player.css">
+  <script type="module" src="/assets/podcast/player.js"></script>
 </head>
 <body>
   <header class="texture-{{ site.texture.style }}">
@@ -13,7 +16,8 @@
   <main>
     <div class="container">
       <div class="post-container">
-      <h1>線上收聽與節目筆記</h1>
+        <h1>線上收聽與節目筆記</h1>
+        {% include player.html %}
           {{ content }}
       </div>
 
