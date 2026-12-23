@@ -21,6 +21,8 @@ permalink: index.html
 
 ## 第十二季
 
+[115: 2026 年末存檔點](/episodes/115)
+
 [114: 快樂的代表──Switch 2](/episodes/114)
 
 ## 第十一季
